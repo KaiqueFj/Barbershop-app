@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
       >
         <Header />
         <div className="grid flex-1 overflow-hidden  ">
-          <main className="w-full  max-w-full 0">{children}</main>
+          <main className="w-full  max-w-full ">{children}</main>
         </div>
       </body>
     </html>

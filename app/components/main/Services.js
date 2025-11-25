@@ -3,20 +3,27 @@ import Image from "next/image";
 
 export default function Services() {
   return (
-    <div className="flex flex-col gap-4 w-full">
-      <div className="flex px-4  flex-row justify-between w-full">
-        <h1 className="text-lg font-semibold text-white">Serviços populares</h1>
-        <h3 className="text-sm text-primary-600 font-normal">ver todos</h3>
+    <div className="flex flex-col gap-4  w-full">
+      {/* Header title and second option */}
+      <div className="flex px-4 items-center flex-row justify-between w-full">
+        <span className="text-lg font-semibold text-primary-500">
+          Serviços populares
+        </span>
+        <span className="text-sm text-primary-600 underline font-normal">
+          ver todos
+        </span>
       </div>
 
-      <div className="w-full max-w-full px-4 flex flex-col overflow-x-auto scroll-smooth gap-2">
+      {/* Services list */}
+
+      <div className="w-full max-w-full ml-4  flex flex-col overflow-x-auto scroll-smooth gap-2">
         <div className="flex gap-4 flex-row  ">
           {data.services.map((service) => (
             <div
-              className="min-w-[260px]   flex flex-col bg-white/5 border border-white/10 rounded-2xl shadow-lg hover:shadow-xl transition-all hover:scale-[1.02]"
+              className="min-w-[220px]   flex flex-col bg-white/5 border border-white/10 rounded-2xl shadow-lg hover:shadow-xl transition-all hover:scale-[1.02]"
               key={service.id}
             >
-              <div className="relative w-full aspect-square flex items-center ">
+              <div className="relative w-full  h-40 flex items-center ">
                 <Image
                   src="/assets/haircut.jpg"
                   alt="Barber"

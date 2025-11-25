@@ -4,7 +4,7 @@ import Services from "./components/main/Services";
 export default function Home() {
   return (
     <div className="w-screen py-6">
-      <div className="flex flex-col max-w-screen items-center gap-6  justify-center mt-8">
+      <div className="flex flex-col gap-6   ">
         <SearchBar />
         <Services />
       </div>
