@@ -1,5 +1,38 @@
 @import "tailwindcss";
 
+@theme {
+  /* -------- PRIMARY (Main brand) -------- */
+  --color-primary-50: #111111; /* Dark background */
+  --color-primary-100: #232323; /* Elevated surfaces */
+  --color-primary-200: #2c2c2c; /* Cards / sections */
+  --color-primary-300: #3a3a3a; /* Borders / outlines */
+  --color-primary-400: #c9c9c9; /* Light text */
+  --color-primary-500: #f5f5f5; /* White text */
+  --color-primary-600: #e1b378; /* Gold accent (buttons/icons) */
+  --color-primary-700: #a9872b; /* Darker gold (hover states) */
+
+  /* -------- SECONDARY (Barbershop feel) -------- */
+  --color-secondary-50: #2b1f1f; /* Subtle burgundy tint */
+  --color-secondary-100: #402c2c; /* Stronger burgundy */
+  --color-secondary-200: #8b3a3a; /* Accent red (barbershop vibe) */
+  --color-secondary-300: #b84545; /* Alerts / high emphasis */
+
+  /* -------- STEEL / METAL TONES -------- */
+  --color-steel-100: #4a4a4a; /* Cool steel gray */
+  --color-steel-200: #6c6c6c; /* Medium steel */
+  --color-steel-300: #9c9c9c; /* Light steel (icons, inactive states) */
+
+  /* -------- STATUS COLORS -------- */
+  --color-success: #3fae6c; /* soft green */
+  --color-warning: #e6b422; /* gold-yellow */
+  --color-danger: #d9534f; /* classic barbershop red */
+
+  /* -------- SPECIAL -------- */
+  --color-gold: #d4af37; /* branding gold */
+  --color-gold-dark: #a9872b;
+  --color-ink: #0e0e0e; /* pure dark background */
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -20,7 +53,7 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  color: var(--color-primary-500);
+  background-color: var(--color-primary-50);
   font-family: Arial, Helvetica, sans-serif;
 }

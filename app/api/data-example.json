@@ -1,0 +1,148 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "name": "Lucas Andrade",
+      "email": "lucas@example.com",
+      "password": "hash123",
+      "role": "client"
+    },
+    {
+      "id": 2,
+      "name": "Mariana Oliveira",
+      "email": "mariana@example.com",
+      "password": "hash123",
+      "role": "client"
+    },
+    {
+      "id": 3,
+      "name": "Renato Silva",
+      "email": "renato@example.com",
+      "password": "hash123",
+      "role": "client"
+    }
+  ],
+
+  "barbers": [
+    {
+      "id": 1,
+      "name": "Rafael Costa",
+      "email": "rafael@barbershop.com",
+      "password": "hash123",
+      "role": "barber"
+    },
+    {
+      "id": 2,
+      "name": "Diego Barros",
+      "email": "diego@barbershop.com",
+      "password": "hash123",
+      "role": "barber"
+    },
+    {
+      "id": 3,
+      "name": "João “Fade Master”",
+      "email": "joao@barbershop.com",
+      "password": "hash123",
+      "role": "barber"
+    }
+  ],
+
+  "services": [
+    {
+      "id": 1,
+      "type": "Corte de Cabelo",
+      "description": "Corte masculino completo (máquina + tesoura)",
+      "price": 45.0
+    },
+    {
+      "id": 2,
+      "type": "Barba",
+      "description": "Aparar barba, navalha, toalha quente",
+      "price": 30.0
+    },
+    {
+      "id": 3,
+      "type": "Sobrancelha",
+      "description": "Design de sobrancelha alinhado",
+      "price": 20.0
+    },
+    {
+      "id": 4,
+      "type": "Pintar Cabelo",
+      "description": "Coloração completa (tons variados)",
+      "price": 80.0
+    },
+    {
+      "id": 5,
+      "type": "Platinado",
+      "description": "Descoloração e tonalização platinada",
+      "price": 150.0
+    }
+  ],
+
+  "bookings": [
+    {
+      "id": 1,
+      "type": "Corte de Cabelo",
+      "date": "2025-02-10T14:00:00",
+      "status": "completed",
+      "price": 45.0,
+      "user_fk": 1,
+      "barber_fk": 1
+    },
+    {
+      "id": 2,
+      "type": "Sobrancelha",
+      "date": "2025-02-11T10:30:00",
+      "status": "completed",
+      "price": 20.0,
+      "user_fk": 2,
+      "barber_fk": 2
+    },
+    {
+      "id": 3,
+      "type": "Pintar Cabelo",
+      "date": "2025-02-12T16:00:00",
+      "status": "pending",
+      "price": 80.0,
+      "user_fk": 1,
+      "barber_fk": 3
+    },
+    {
+      "id": 4,
+      "type": "Corte de Cabelo",
+      "date": "2025-02-12T09:00:00",
+      "status": "cancelled",
+      "price": 45.0,
+      "user_fk": 3,
+      "barber_fk": 1
+    },
+    {
+      "id": 5,
+      "type": "Barba",
+      "date": "2025-02-13T18:00:00",
+      "status": "pending",
+      "price": 30.0,
+      "user_fk": 2,
+      "barber_fk": 2
+    },
+    {
+      "id": 6,
+      "type": "Platinado",
+      "date": "2025-02-15T13:00:00",
+      "status": "completed",
+      "price": 150.0,
+      "user_fk": 3,
+      "barber_fk": 3
+    },
+    {
+      "id": 7,
+      "type": "Corte de Cabelo",
+      "date": "2025-02-18T11:00:00",
+      "status": "pending",
+      "price": 45.0,
+      "user_fk": 1,
+      "barber_fk": 2
+    }
+  ]
+}
